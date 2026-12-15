@@ -1,0 +1,59 @@
+# Local development services. Ports are offset so they don't clash with
+# anything already installed on the machine.
+name: poshlover
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: poshlover
+      POSTGRES_PASSWORD: poshlover
+      POSTGRES_DB: poshlover
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U poshlover"]
+      interval: 3s
+      retries: 20
+  valkey:
+    image: valkey/valkey:8-alpine
+    command: ["valkey-server", "--appendonly", "yes"]
+    ports: ["127.0.0.1:6380:6379"]
+    volumes: ["valkeydata:/data"]
+  meilisearch:
+    image: getmeili/meilisearch:v1.15
+    environment:
+      MEILI_MASTER_KEY: poshlover-dev-master-key
+      MEILI_NO_ANALYTICS: "true"
+    ports: ["127.0.0.1:7700:7700"]
+    volumes: ["meilidata:/meili_data"]
+  # Saves the database to ./backups at start and every 24 hours, and keeps 14 days.
+  backup:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    depends_on:
+      postgres: { condition: service_healthy }
+    environment:
+      PGHOST: postgres
+      PGUSER: poshlover
+      PGPASSWORD: poshlover
+      PGDATABASE: poshlover
+    volumes: ["./backups:/backups"]
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        while true; do
+          f=/backups/poshlover-$$(date -u +%Y%m%d-%H%M%S).dump
+          if pg_dump -Fc -f "$$f.part" && mv "$$f.part" "$$f"; then
+            echo "saved $$f"
+            find /backups -name '*.dump' -mtime +14 -delete
+            sleep 86400
+          else
+            echo "BACKUP FAILED, trying again in 5 minutes"
+            rm -f "$$f.part"
+            sleep 300
+          fi
+        done
+volumes:
+  pgdata:
+  valkeydata:
+  meilidata:

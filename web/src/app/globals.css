@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #16211d;
+  --color-soft: #55635d;
+  --color-line: #d8dfdb;
+  --color-mist: #eef2ef;
+  --color-bottle: #12392f;
+  --color-bottle-deep: #0b2720;
+  --color-blush: #f6b3c4;
+  --color-blush-pale: #fde6ec;
+  --color-sale: #b0183f;
+  --font-sans: var(--font-taka), var(--font-anek), system-ui, sans-serif;
+  --font-display: var(--font-taka), var(--font-anek), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scrollbar-gutter: stable;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: #fff;
+    color: var(--color-ink);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-stretch: 112%;
+    letter-spacing: -0.02em;
+    word-spacing: 0.06em;
+    text-wrap: balance;
+  }
+  /* Room for the buy bar that phones show on product pages */
+  body:has([data-buy-bar]) {
+    padding-bottom: 4.75rem;
+  }
+  body:has(dialog:modal) {
+    overflow: hidden;
+  }
+  button,
+  summary,
+  select,
+  label:has(input[type="checkbox"], input[type="radio"]) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-bottle);
+    outline-offset: 2px;
+  }
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--color-bottle);
+  }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 84rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.875rem;
+  padding: 0.625rem 1.5rem;
+  background: var(--color-bottle);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+  &:hover {
+    background: var(--color-bottle-deep);
+  }
+  &:disabled {
+    background: #aab6b0;
+  }
+}
+
+@utility btn-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.875rem;
+  padding: 0.625rem 1.25rem;
+  border: 1px solid var(--color-ink);
+  background: #fff;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+  &:hover {
+    background: var(--color-mist);
+  }
+  &:disabled {
+    border-color: var(--color-line);
+    color: var(--color-soft);
+  }
+}
+
+@utility field {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #8d9a94;
+  border-radius: 4px;
+  background: #fff;
+  /* 16px stops iPhones zooming in when a field is tapped */
+  font-size: 1rem;
+}
+
+@utility link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@page {
+  margin: 14mm;
+}

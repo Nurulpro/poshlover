@@ -1,0 +1,127 @@
+{
+  "categories": [
+    { "slug": "women", "name": "Women", "department": "fashion" },
+    { "slug": "men", "name": "Men", "department": "fashion" },
+    { "slug": "sarees", "name": "Sarees", "department": "fashion" },
+    { "slug": "makeup", "name": "Makeup", "department": "beauty" },
+    { "slug": "skincare", "name": "Skincare", "department": "beauty" },
+    { "slug": "fragrance", "name": "Fragrance", "department": "beauty" }
+  ],
+  "products": [
+    {
+      "slug": "straight-cut-linen-kurti", "sku": "WK01", "name": "Straight-Cut Linen Kurti", "brand": "Poshlover", "category": "women",
+      "description": "A knee-length kurti in washed linen blend with side slits and three-quarter sleeves. Light enough for a Dhaka afternoon and neat enough for the office.",
+      "attributes": { "art": "kurti", "material": "55% linen, 45% cotton", "fit": "Straight. Take your usual size.", "care": "Cold hand wash. Dry in shade.", "tags": ["office", "summer"] },
+      "colors": [["Bottle Green", "#1f5c4a", "Green"], ["Rose", "#d9788f", "Pink"], ["Ink", "#2b3350", "Blue"]],
+      "sizes": [{ "size": "S", "price": 1650, "stock": 9 }, { "size": "M", "price": 1650, "stock": 14 }, { "size": "L", "price": 1650, "stock": 12 }, { "size": "XL", "price": 1650, "stock": 4 }]
+    },
+    {
+      "slug": "velvet-matte-lipstick", "sku": "BM01", "name": "Velvet Matte Lipstick", "brand": "Poshlover Beauty", "category": "makeup",
+      "description": "Full colour in one pass with a soft matte finish that doesn't pull at dry lips. Lasts through lunch; reapply after a heavy meal.",
+      "attributes": { "art": "lipstick", "skin_types": ["All"], "ingredients": "Dimethicone, isododecane, kaolin, jojoba seed oil, vitamin E, iron oxides.", "how_to_use": "Apply from the centre of the lips outward. Blot once and add a second layer for longer wear.", "tags": ["lip", "matte", "party"] },
+      "colors": [["Brick Lane", "#9c3327", "Red"], ["Dusty Petal", "#c26a76", "Pink"], ["Plum Night", "#5d1f3b", "Purple"], ["Cha", "#9a5b41", "Brown"]],
+      "sizes": [{ "size": "3.5 g", "price": 690, "was": 850, "stock": 30 }],
+      "expires_in_days": 720
+    },
+    {
+      "slug": "cotton-panjabi-band-collar", "sku": "MP01", "name": "Band-Collar Cotton Panjabi", "brand": "Poshlover", "category": "men",
+      "description": "A clean panjabi in fine combed cotton with a band collar and a concealed button placket. Dress it up for Eid or wear it plain on Fridays.",
+      "attributes": { "art": "panjabi", "material": "100% combed cotton", "fit": "Regular, knee length.", "care": "Machine wash cold. Warm iron.", "tags": ["eid", "friday", "festive"] },
+      "colors": [["White", "#eef0f2", "White"], ["Deep Teal", "#17545c", "Green"], ["Maroon", "#6d2030", "Red"]],
+      "sizes": [{ "size": "M", "price": 2190, "stock": 11 }, { "size": "L", "price": 2190, "stock": 15 }, { "size": "XL", "price": 2190, "stock": 9 }, { "size": "XXL", "price": 2290, "stock": 4 }]
+    },
+    {
+      "slug": "vitamin-c-brightening-serum", "sku": "BS01", "name": "10% Vitamin C Serum", "brand": "Poshlover Beauty", "category": "skincare",
+      "description": "A light water-based serum for dull, uneven skin. Uses a stable form of vitamin C that holds up in heat and humidity.",
+      "attributes": { "art": "serum", "skin_types": ["Normal", "Oily", "Combination"], "ingredients": "Water, ethyl ascorbic acid 10%, glycerin, niacinamide, hyaluronic acid, ferulic acid.", "how_to_use": "Use 3 to 4 drops on clean skin in the morning, then sunscreen. Patch test first.", "tags": ["glow", "serum", "brightening"] },
+      "sizes": [{ "size": "15 ml", "price": 750, "stock": 20 }, { "size": "30 ml", "price": 1290, "was": 1450, "stock": 18 }],
+      "expires_in_days": 540
+    },
+    {
+      "slug": "handloom-cotton-saree", "sku": "SR01", "name": "Handloom Cotton Saree", "brand": "Tangail Weaves", "category": "sarees",
+      "description": "Woven on handlooms in Tangail with a contrast border. Soft from the first wear. Comes with an unstitched blouse piece.",
+      "attributes": { "art": "saree", "material": "100% handloom cotton", "fit": "5.5 m saree with 0.8 m blouse piece.", "care": "Hand wash separately for the first three washes.", "tags": ["tant", "handloom", "pohela boishakh"] },
+      "colors": [["Mustard", "#d19a26", "Yellow"], ["Magenta", "#a8265e", "Pink"], ["Leaf", "#4f7d3a", "Green"]],
+      "sizes": [{ "size": "Free size", "price": 2850, "stock": 8 }]
+    },
+    {
+      "slug": "daily-sunscreen-spf50", "sku": "BS02", "name": "No-Cast Sunscreen SPF 50", "brand": "Poshlover Beauty", "category": "skincare",
+      "description": "Sits clear on medium and deep skin with no grey cast. Dries down in about a minute and works under makeup.",
+      "attributes": { "art": "tube", "skin_types": ["All"], "ingredients": "Water, ethylhexyl triazone, bemotrizinol, glycerin, niacinamide, silica.", "how_to_use": "Apply two finger-lengths to face and neck 15 minutes before going out. Reapply every two hours outdoors.", "tags": ["spf", "sun", "daily"] },
+      "sizes": [{ "size": "50 ml", "price": 980, "stock": 26 }],
+      "expires_in_days": 80
+    },
+    {
+      "slug": "tiered-midi-dress", "sku": "WD01", "name": "Tiered Midi Dress", "brand": "Poshlover", "category": "women",
+      "description": "A loose midi with three gathered tiers, full sleeves and deep side pockets. Fully lined.",
+      "attributes": { "art": "dress", "material": "Viscose, cotton lining", "fit": "Relaxed. Size down for a closer fit.", "care": "Gentle machine wash. Cool iron.", "tags": ["dawat", "modest"] },
+      "colors": [["Plum", "#5a2a4c", "Purple"], ["Terracotta", "#b85a3c", "Orange"]],
+      "sizes": [{ "size": "S", "price": 2450, "was": 2950, "stock": 6 }, { "size": "M", "price": 2450, "was": 2950, "stock": 8 }, { "size": "L", "price": 2450, "was": 2950, "stock": 3 }]
+    },
+    {
+      "slug": "attar-inspired-eau-de-parfum", "sku": "BF01", "name": "Shiuli Eau de Parfum", "brand": "Poshlover Beauty", "category": "fragrance",
+      "description": "Night jasmine over sandalwood and a little musk. Starts bright, settles soft, and stays close to the skin for six to eight hours.",
+      "attributes": { "art": "perfume", "ingredients": "Alcohol denat., parfum, water, linalool, benzyl salicylate.", "how_to_use": "Spray on pulse points from 15 cm away. Don't rub.", "tags": ["gift", "jasmine", "attar"] },
+      "sizes": [{ "size": "30 ml", "price": 1850, "stock": 10 }, { "size": "50 ml", "price": 2650, "stock": 7 }],
+      "expires_in_days": 1000
+    },
+    {
+      "slug": "oxford-shirt", "sku": "MS01", "name": "Everyday Oxford Shirt", "brand": "Poshlover", "category": "men",
+      "description": "A button-down in mid-weight Oxford cotton that looks better after a few washes. Curved hem, so it works untucked.",
+      "attributes": { "art": "shirt", "material": "100% Oxford cotton", "fit": "Regular.", "care": "Machine wash warm.", "tags": ["office", "formal"] },
+      "colors": [["Sky", "#a9c4de", "Blue"], ["White", "#eef0f2", "White"], ["Olive", "#6c7145", "Green"]],
+      "sizes": [{ "size": "M", "price": 1490, "stock": 16 }, { "size": "L", "price": 1490, "stock": 18 }, { "size": "XL", "price": 1490, "stock": 10 }]
+    },
+    {
+      "slug": "cream-blush", "sku": "BM02", "name": "Soft Melt Cream Blush", "brand": "Poshlover Beauty", "category": "makeup",
+      "description": "A cream blush you can blend with your fingers. Builds from a faint flush to full colour without going patchy over foundation.",
+      "attributes": { "art": "compact", "skin_types": ["Normal", "Dry", "Combination"], "ingredients": "Caprylic triglyceride, candelilla wax, squalane, mica, iron oxides.", "how_to_use": "Warm a little with a fingertip and tap onto the cheeks.", "tags": ["cheek", "natural"] },
+      "colors": [["Guava", "#e0747b", "Pink"], ["Apricot", "#e0906a", "Orange"], ["Berry", "#a13e5c", "Purple"]],
+      "sizes": [{ "size": "5 g", "price": 790, "stock": 15 }],
+      "expires_in_days": 600
+    },
+    {
+      "slug": "heavyweight-tee", "sku": "MT01", "name": "Heavyweight Boxy Tee", "brand": "Poshlover", "category": "men",
+      "description": "A 240 gsm cotton tee with a boxy cut and a tight collar that keeps its shape.",
+      "attributes": { "art": "tee", "material": "100% cotton, 240 gsm", "fit": "Boxy. Take your usual size.", "care": "Machine wash cold, inside out.", "tags": ["casual", "t-shirt"] },
+      "colors": [["Black", "#26252b", "Black"], ["Rust", "#a64b2a", "Orange"], ["Stone", "#c9c3b8", "Neutral"]],
+      "sizes": [{ "size": "M", "price": 890, "was": 1090, "stock": 20 }, { "size": "L", "price": 890, "was": 1090, "stock": 22 }, { "size": "XL", "price": 890, "was": 1090, "stock": 8 }]
+    },
+    {
+      "slug": "barrier-repair-cream", "sku": "BS03", "name": "Barrier Repair Cream", "brand": "Poshlover Beauty", "category": "skincare",
+      "description": "A rich, fragrance-free cream with ceramides for dry or irritated skin. Good for winter and for skin recovering from strong actives.",
+      "attributes": { "art": "jar", "skin_types": ["Dry", "Sensitive", "Normal"], "ingredients": "Water, glycerin, shea butter, ceramide NP, ceramide AP, cholesterol, panthenol.", "how_to_use": "Massage into clean, slightly damp skin morning and night.", "tags": ["moisturiser", "winter", "fragrance-free"] },
+      "sizes": [{ "size": "50 g", "price": 1150, "stock": 14 }],
+      "expires_in_days": 480
+    },
+    {
+      "slug": "soft-silk-party-saree", "sku": "SR02", "name": "Soft Silk Party Saree", "brand": "Tangail Weaves", "category": "sarees",
+      "description": "A fluid silk-blend saree with a fine metallic border that drapes without stiffening. Made for weddings and evening dawats.",
+      "attributes": { "art": "saree", "material": "Silk blend", "fit": "5.5 m saree with 0.8 m blouse piece.", "care": "Dry clean only.", "tags": ["wedding", "party", "silk"] },
+      "colors": [["Wine", "#701f35", "Red"], ["Peacock", "#0f5f6e", "Blue"]],
+      "sizes": [{ "size": "Free size", "price": 5400, "was": 6200, "stock": 5 }]
+    },
+    {
+      "slug": "smudge-proof-kajal", "sku": "BM03", "name": "Smudge-Proof Kajal", "brand": "Poshlover Beauty", "category": "makeup",
+      "description": "A soft pencil that glides on, then sets in 30 seconds and stays put in humidity. Safe for the waterline.",
+      "attributes": { "art": "kajal", "skin_types": ["All"], "ingredients": "Cyclopentasiloxane, synthetic wax, castor oil, vitamin E, iron oxides.", "how_to_use": "Line, then smudge within 30 seconds if you want a softer look.", "tags": ["eye", "kohl", "eyeliner"] },
+      "colors": [["Black", "#1b1a1f", "Black"], ["Brown", "#50342a", "Brown"]],
+      "sizes": [{ "size": "0.35 g", "price": 390, "stock": 40 }],
+      "expires_in_days": 800
+    },
+    {
+      "slug": "wide-leg-trousers", "sku": "WT01", "name": "Wide-Leg Trousers", "brand": "Poshlover", "category": "women",
+      "description": "High-waisted trousers with a clean front, an elasticated back and a wide leg that moves well. Two deep pockets.",
+      "attributes": { "art": "trousers", "material": "Viscose and linen blend", "fit": "High rise, wide leg.", "care": "Gentle machine wash.", "tags": ["office", "palazzo"] },
+      "colors": [["Black", "#26252b", "Black"], ["Sand", "#cdb594", "Neutral"]],
+      "sizes": [{ "size": "S", "price": 1390, "stock": 7 }, { "size": "M", "price": 1390, "stock": 10 }, { "size": "L", "price": 1390, "stock": 4 }]
+    },
+    {
+      "slug": "oud-noir-perfume-oil", "sku": "BF02", "name": "Oud Noir Perfume Oil", "brand": "Poshlover Beauty", "category": "fragrance",
+      "description": "An alcohol-free roll-on with smoky oud, rose and amber. One swipe on the wrist is plenty.",
+      "attributes": { "art": "rollon", "ingredients": "Fractionated coconut oil, parfum, citronellol, geraniol.", "how_to_use": "Roll onto wrists and behind the ears.", "tags": ["attar", "alcohol-free", "oud"] },
+      "sizes": [{ "size": "8 ml", "price": 950, "stock": 0 }],
+      "expires_in_days": 900
+    }
+  ]
+}
