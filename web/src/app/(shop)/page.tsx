@@ -1,9 +1,12 @@
+import { Great_Vibes } from "next/font/google";
 import Image from "next/image";
 import Link from "next/link";
 import { Rail } from "@/components/product-card";
 import { getCategories, getConfig, getShelf } from "@/lib/api";
 import { taka } from "@/lib/format";
 import type { Card } from "@/lib/types";
+
+const script = Great_Vibes({ weight: "400", subsets: ["latin"] });
 
 function Shelf({ title, href, items, className = "mt-14 md:mt-20" }: { title: string; href: string; items: Card[]; className?: string }) {
   if (items.length === 0) return null;
@@ -61,16 +64,16 @@ export default async function Home() {
   return (
     <>
       <div className="@container">
-        <section className="bg-bottle text-white md:grid md:min-h-[34rem] md:grid-cols-[1fr_1.2fr]">
+        <section className="bg-mist text-bottle md:grid md:min-h-[34rem] md:grid-cols-[1fr_1.2fr]">
           <div className="flex flex-col justify-center px-4 pt-9 pb-8 md:py-14 md:pr-8 md:pl-[max(2rem,calc((100cqw-84rem)/2+2rem))]">
-            <h1 className="max-w-[12ch] text-[2.75rem] leading-[1.02] text-blush md:text-6xl lg:text-7xl">
+            <h1 className={`${script.className} text-[3.5rem] leading-[1.05] font-normal tracking-normal [word-spacing:normal] md:text-7xl lg:text-[5.5rem]`}>
               Clothes and beauty that hold up to Dhaka weather
             </h1>
             <div className="mt-7 flex gap-3">
-              <Link href="/c/fashion" className="btn whitespace-nowrap bg-blush! max-sm:px-4! text-bottle! hover:bg-white!">
+              <Link href="/c/fashion" className="btn whitespace-nowrap max-sm:px-4!">
                 Shop fashion
               </Link>
-              <Link href="/c/beauty" className="btn border whitespace-nowrap border-white/60 max-sm:px-4! hover:border-white">
+              <Link href="/c/beauty" className="btn border whitespace-nowrap border-bottle bg-transparent! text-bottle! max-sm:px-4! hover:bg-white!">
                 Shop beauty
               </Link>
             </div>

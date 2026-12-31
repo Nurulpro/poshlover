@@ -22,7 +22,7 @@ export default async function ShopLayout({ children }: LayoutProps<"/">) {
         <div className="wrap grid grid-cols-2 gap-x-6 gap-y-9 py-12 md:grid-cols-3 lg:grid-cols-[2fr_1fr_1fr_1fr]">
           <div className="col-span-2 max-w-sm md:col-span-3 lg:col-span-1">
             <p className="font-display text-2xl font-bold">Poshlover</p>
-            <p className="mt-3 text-white/80">
+            <p className="mt-3 text-white/90">
               Delivery is {taka(config.shipping_dhaka)} in Dhaka and {taka(config.shipping_outside)} everywhere else
               {config.free_shipping_over > 0 && <>, and free on orders over {taka(config.free_shipping_over)}</>}. Pay in
               cash when it arrives.
@@ -38,7 +38,7 @@ export default async function ShopLayout({ children }: LayoutProps<"/">) {
                   .filter((c) => c.department === d)
                   .map((c) => (
                     <li key={c.id}>
-                      <Link href={`/c/${c.slug}`} className="block py-1 text-white/80 hover:text-white hover:underline">
+                      <Link href={`/c/${c.slug}`} className="block py-1 text-white/90 hover:text-white hover:underline">
                         {c.name}
                       </Link>
                     </li>
@@ -56,7 +56,7 @@ export default async function ShopLayout({ children }: LayoutProps<"/">) {
                 ["/privacy", "Privacy"],
               ].map(([href, label]) => (
                 <li key={href}>
-                  <Link href={href} className="block py-1 text-white/80 hover:text-white hover:underline">
+                  <Link href={href} className="block py-1 text-white/90 hover:text-white hover:underline">
                     {label}
                   </Link>
                 </li>

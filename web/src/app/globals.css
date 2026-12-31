@@ -24,6 +24,14 @@
     background: #fff;
     color: var(--color-ink);
   }
+  /* The storefront is pink and charcoal. Admin and invoices keep the colours above. */
+  body:has(> #main) {
+    --color-mist: #fbefef;
+    --color-line: #e3c6c8;
+    --color-bottle: #2e2426;
+    --color-bottle-deep: #4a3a3d;
+    background: #f4dedf;
+  }
   h1,
   h2,
   h3 {
